@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Test Case Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>AI Test Case Generator</h1>
+
+    <label>Groq API Key</label>
+    <input type="password" id="apiKey" placeholder="Enter your Groq API key" />
+
+    <label>User Story / Idea</label>
+    <textarea id="userStory" rows="6" placeholder="Describe your product idea or user story..."></textarea>
+
+    <button id="generateBtn">Generate Test Cases</button>
+
+    <div id="result" class="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
